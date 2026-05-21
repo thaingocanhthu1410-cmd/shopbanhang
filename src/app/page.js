@@ -5,35 +5,35 @@ import Header from "./components/header/header.js";
 import Footer from "./components/footer/footer.js";
 
 export default function Home() {
-  // 1. Dữ liệu sản phẩm Makeup 
+  // 1. Dữ liệu sản phẩm Thể thao
   const products = [
-    { id: 0, img: "/makeup_lip_01.jpg", name: "Son kem lì mịn môi Merzy Soft Touch", price: "185.000đ", old: "250.000đ", remain: 25, total: 50 },
-    { id: 1, img: "/makeup_cushion_02.jpg", name: "Phấn nước che phủ hoàn hảo Laneige Neo Cushion", price: "450.000đ", old: "590.000đ", remain: 12, total: 30 },
-    { id: 2, img: "/makeup_foundation_03.jpg", name: "Kem nền kiềm dầu Maybelline Fit Me Matte", price: "215.000đ", old: "280.000đ", remain: 18, total: 40 },
-    { id: 3, img: "/makeup_palette_04.jpg", name: "Bảng phấn mắt 9 ô Romand Better Than Palette", price: "320.000đ", old: "420.000đ", remain: 8, total: 20 },
-    { id: 4, img: "/makeup_mascara_05.jpg", name: "Chuốt mi cong dày Kiss Me Heroine Make Mascara", price: "260.000đ", old: "330.000đ", remain: 15, total: 35 },
-    { id: 5, img: "/makeup_blusher_06.jpg", name: "Phấn má hồng dạng nén 3CE Face Blush", price: "290.000đ", old: "380.000đ", remain: 9, total: 15 },
+    { id: 0, img: "/sport_shoes_01.jpg", name: "Giày Chạy Bộ Siêu Nhẹ Jogging Pro", price: "450.000đ", old: "600.000đ", remain: 25, total: 50 },
+    { id: 1, img: "/sport_jersey_02.jpg", name: "Bộ Quần Áo Bóng Đá Thấm Hút Cực Tốt", price: "185.000đ", old: "250.000đ", remain: 12, total: 30 },
+    { id: 2, img: "/sport_racket_03.jpg", name: "Vợt Cầu Lông Carbon Khung Siêu Bền", price: "590.000đ", old: "800.000đ", remain: 18, total: 40 },
+    { id: 3, img: "/sport_bag_04.jpg", name: "Balo Thể Thao Chống Nước Đa Năng", price: "290.000đ", old: "390.000đ", remain: 8, total: 20 },
+    { id: 4, img: "/sport_bottle_05.jpg", name: "Bình Nước Thể Thao Giữ Nhiệt 1000ml", price: "150.000đ", old: "220.000đ", remain: 15, total: 35 },
+    { id: 5, img: "/sport_yoga_06.jpg", name: "Thảm Tập Yoga Định Tuyến TPE 6mm", price: "240.000đ", old: "350.000đ", remain: 9, total: 15 },
   ];
 
-  // 2. Danh mục sản phẩm ngành Mỹ phẩm
-  const categories = ["Son môi", "Phấn nước / Kem nền", "Trang điểm mắt", "Phấn má / Khối", "Cọ & Dụng cụ"];
+  // 2. Danh mục sản phẩm ngành Thể thao
+  const categories = ["Giày chạy bộ", "Áo quần thể thao", "Vợt cầu lông / Tennis", "Balo & Phụ kiện", "Dụng cụ tập Yoga"];
 
-  // 3. Chính sách ưu đãi cho khách mua mỹ phẩm
+  // 3. Chính sách ưu đãi cho khách mua đồ thể thao
   const promotions = [
     { icon: "✨", title: "Chính hãng 100%", desc: "Hoàn tiền x10 nếu phát hiện hàng fake" },
     { icon: "🚚", title: "Freeship toàn quốc", desc: "Cho mọi đơn hàng từ 399k" },
-    { icon: "🎁", title: "Quà tặng độc quyền", desc: "Tặng sample cao cấp cho mỗi đơn hàng" },
-    { icon: "💬", title: "Tư vấn chuyên nghiệp", desc: "Hỗ trợ chọn tone màu phù hợp 24/7" },
+    { icon: "🎁", title: "Quà tặng năng động", desc: "Tặng vớ thể thao cho đơn hàng từ 300k" },
+    { icon: "💬", title: "Tư vấn chọn size", desc: "Hỗ trợ chọn size chuẩn xác 24/7" },
   ];
 
   return (
     <div className={styles.container}>
       <Header />
 
-      {/* Banner chuẩn Mood làm đẹp */}
+      {/* Banner chuẩn Mood Thể Thao */}
       <div className={styles.banner}>
         <div className={styles.bannerContent}>
-          <h1 className={styles.bannerTitle}>Tôn vinh <span className={styles.highlight}>vẻ đẹp tự nhiên</span> của bạn</h1>
+          <h1 className={styles.bannerTitle}>Bứt phá giới hạn - <span className={styles.highlight}>Nâng tầm phong cách</span> thể thao</h1>
           <button className={styles.bannerBtn}>Khám phá ngay</button>
         </div>
       </div>

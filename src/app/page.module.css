@@ -1,8 +1,8 @@
 /* Container chính của toàn bộ trang */
 .container {
   font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  color: #4a4a4a;
-  background-color: #fffafb; /* Nền hồng siêu nhạt cực nịnh mắt */
+  color: #222;
+  background-color: #f8f9fa; /* Nền xám nhạt thể thao sạch sẽ */
   min-height: 100vh;
   padding: 0;
   margin: 0;
@@ -10,8 +10,9 @@
 
 /* ==================== BANNER ==================== */
 .banner {
-  background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%); /* Hiệu ứng chuyển màu hồng cam đào */
-  height: 450px;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/banner-sport.jpg') no-repeat center center/cover; /* Bạn có thể thêm ảnh nền thể thao phía sau */
+  background-color: #111; 
+  height: 500px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -21,45 +22,46 @@
 }
 
 .bannerContent {
-  max-width: 600px;
+  max-width: 700px;
 }
 
 .bannerTitle {
-  font-size: 2.8rem;
-  font-weight: 700;
-  margin-bottom: 20px;
-  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.15);
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.5);
 }
 
 .highlight {
-  color: #fff;
-  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: #ff4500; /* Màu cam đỏ thể thao cực cháy */
   background: linear-gradient(to right, #ff416c, #ff4b2b);
   -webkit-background-clip: text;
-  background-clip: text; /* Thêm dòng này vào */
+  background-clip: text;
   -webkit-text-fill-color: transparent;
-  -webkit-text-fill-color: transparent;
-  font-weight: 800;
 }
 
 .bannerBtn {
-  background-color: #fff;
-  color: #ff6584; /* Chữ màu hồng đậm */
+  background-color: #ff4500;
+  color: #fff;
   border: none;
-  padding: 12px 35px;
-  font-size: 1rem;
-  font-weight: bold;
-  border-radius: 50px;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 4px; /* Vuông vắn khỏe khoắn */
   cursor: pointer;
-  box-shadow: 0 4px 15px rgba(255, 101, 132, 0.3);
+  box-shadow: 0 4px 15px rgba(255, 69, 0, 0.4);
   transition: all 0.3s ease;
 }
 
 .bannerBtn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(255, 101, 132, 0.5);
-  background-color: #ff6584;
-  color: #fff;
+  box-shadow: 0 6px 20px rgba(255, 69, 0, 0.6);
+  background-color: #fff;
+  color: #111;
 }
 
 /* ==================== PROMOTIONS (ƯU ĐÃI) ==================== */
@@ -68,7 +70,7 @@
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
   max-width: 1200px;
-  margin: -40px auto 40px auto; /* Đẩy section lên đè nhẹ lên banner */
+  margin: -50px auto 40px auto; 
   padding: 0 20px;
   position: relative;
   z-index: 10;
@@ -76,20 +78,21 @@
 
 .promoCard {
   background-color: #fff;
-  padding: 20px;
-  border-radius: 15px;
+  padding: 25px 20px;
+  border-radius: 8px;
   text-align: center;
-  box-shadow: 0 10px 25px rgba(255, 182, 193, 0.2);
-  border: 1px solid #ffe4e6;
-  transition: transform 0.3s;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #111; /* Thanh đen định hình phía trên */
+  transition: all 0.3s;
 }
 
 .promoCard:hover {
   transform: translateY(-5px);
+  border-top-color: #ff4500;
 }
 
 .promoIcon {
-  font-size: 2rem;
+  font-size: 2.2rem;
   display: block;
   margin-bottom: 10px;
 }
@@ -97,12 +100,14 @@
 .promoCard h3 {
   margin: 10px 0 5px 0;
   font-size: 1.1rem;
-  color: #ff4d6d; /* Tiêu đề màu hồng sen */
+  text-transform: uppercase;
+  color: #111;
+  font-weight: 700;
 }
 
 .promoCard p {
   font-size: 0.9rem;
-  color: #7a7a7a;
+  color: #666;
   margin: 0;
 }
 
@@ -111,54 +116,54 @@
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 15px;
   max-width: 1200px;
-  margin: 0 auto 40px auto;
+  margin: 0 auto 50px auto;
   padding: 0 20px;
 }
 
 .categoryBtn {
   background-color: #fff;
-  color: #ff758f;
-  border: 2px solid #ffb3c1;
-  padding: 10px 24px;
+  color: #111;
+  border: 2px solid #ddd;
+  padding: 12px 28px;
   font-size: 0.95rem;
-  font-weight: 600;
-  border-radius: 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 4px;
   cursor: pointer;
   transition: all 0.2s;
 }
 
 .categoryBtn:hover {
-  background-color: #ff758f;
+  background-color: #111;
   color: #fff;
-  border-color: #ff758f;
+  border-color: #111;
 }
 
 /* ==================== PRODUCTS (SẢN PHẨM) ==================== */
 .productsSection {
   max-width: 1200px;
-  margin: 0 auto 60px auto;
+  margin: 0 auto 80px auto;
   padding: 0 20px;
 }
 
 .productsSection h2 {
   text-align: center;
-  color: #ff4d6d;
-  font-size: 2rem;
-  margin-bottom: 30px;
-  position: relative;
+  color: #111;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
 }
 
-/* Thêm một cái gạch chân hình tim hoặc thanh hồng nhỏ dưới tiêu đề */
 .productsSection h2::after {
   content: '';
   display: block;
-  width: 60px;
-  height: 4px;
-  background-color: #ff758f;
-  border-radius: 2px;
-  margin: 8px auto 0 auto;
+  width: 80px;
+  height: 5px;
+  background-color: #ff4500;
+  margin: 10px auto 0 auto;
 }
 
 .productsGrid {
@@ -169,10 +174,10 @@
 
 .productCard {
   background-color: #fff;
-  border-radius: 20px;
+  border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 5px 15px rgba(255, 182, 193, 0.15);
-  border: 1px solid #fff0f3;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+  border: 1px solid #eee;
   padding: 15px;
   display: flex;
   flex-direction: column;
@@ -181,71 +186,71 @@
 
 .productCard:hover {
   transform: translateY(-8px);
-  box-shadow: 0 15px 30px rgba(255, 117, 143, 0.25);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.imgWrapper {
+  overflow: hidden;
+  border-radius: 6px;
 }
 
 .productImg {
   width: 100%;
-  height: 250px;
+  height: 260px;
   object-fit: cover;
-  border-radius: 15px;
-  background-color: #fff5f6; /* Nền ảnh phòng trường hợp ảnh trong suốt */
+  transition: transform 0.5s ease;
+}
+
+.productCard:hover .productImg {
+  transform: scale(1.06); /* Hiệu ứng zoom ảnh nhẹ khi hover */
 }
 
 .productName {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: #333;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111;
   margin: 15px 0 10px 0;
   line-height: 1.4;
-  height: 44px; /* Giới hạn chiều cao để các card đều nhau */
-  display: -webkit-box;
-  overflow: hidden;
+  height: 44px;
   display: -webkit-box;
   -webkit-line-clamp: 2;
-  line-clamp: 2; /* Thêm dòng tiêu chuẩn này vào phía dưới */
-  -webkit-box-orient: vertical;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 
 .productPrice {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: #ff4d6d; /* Giá tiền màu hồng đậm nổi bật */
-  margin: 0 0 12px 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ff4500;
+  margin: 0 0 15px 0;
 }
 
 .oldPrice {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: normal;
-  color: #b1b1b1;
+  color: #aaa;
   text-decoration: line-through;
   margin-left: 8px;
 }
 
-/* Thanh hiển thị tiến trình số lượng còn lại */
+/* Thanh số lượng thể thao */
 .stockInfo {
-  margin-top: auto; /* Đẩy xuống dưới cùng card */
+  margin-top: auto;
   font-size: 0.85rem;
-  color: #666;
+  color: #555;
 }
 
 .progressBar {
   height: 6px;
-  background-color: #ffccd5; /* Nền thanh màu hồng nhạt */
-  border-radius: 10px;
-  margin-top: 5px;
-  position: relative;
+  background-color: #eee;
+  border-radius: 3px;
+  margin-top: 6px;
   overflow: hidden;
 }
 
-/* Tạo hiệu ứng màu đậm cho phần thanh đã bán/còn lại */
-.progressBar::before {
-  content: '';
-  display: block;
+.progressFill {
   height: 100%;
-  width: 100%; /* Chạy theo % cấu hình ở style inline trong JS */
-  background: linear-gradient(90deg, #ff758f, #ff4d6d);
-  border-radius: 10px;
+  background: linear-gradient(90deg, #ff4500, #ff7500);
+  border-radius: 3px;
 }
